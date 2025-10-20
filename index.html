@@ -1,0 +1,1173 @@
+<!-- 
+ -->
+
+<!DOCTYPE html>
+<html class="no-js" lang="en-GB">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script>
+        document.documentElement.className = 'has-js';
+    </script>
+    <title>Pittachhara</title>
+    <meta name='robots' content='max-image-preview:large' />
+    <style>
+        img:is([sizes="auto" i], [sizes^="auto," i]) {
+            contain-intrinsic-size: 3000px 1500px
+        }
+    </style>
+    <link rel='dns-prefetch' href='//unpkg.co' />
+    <link rel='dns-prefetch' href='//unpkg.com' />
+    <style id='wp-block-library-inline-css'>
+        :root {
+            --wp-admin-theme-color: #007cba;
+            --wp-admin-theme-color--rgb: 0, 124, 186;
+            --wp-admin-theme-color-darker-10: #006ba1;
+            --wp-admin-theme-color-darker-10--rgb: 0, 107, 161;
+            --wp-admin-theme-color-darker-20: #005a87;
+            --wp-admin-theme-color-darker-20--rgb: 0, 90, 135;
+            --wp-admin-border-width-focus: 2px;
+            --wp-block-synced-color: #7a00df;
+            --wp-block-synced-color--rgb: 122, 0, 223;
+            --wp-bound-block-color: var(--wp-block-synced-color)
+        }
+
+        @media (min-resolution:192dpi) {
+            :root {
+                --wp-admin-border-width-focus: 1.5px
+            }
+        }
+
+        .wp-element-button {
+            cursor: pointer
+        }
+
+        :root {
+            --wp--preset--font-size--normal: 16px;
+            --wp--preset--font-size--huge: 42px
+        }
+
+        :root .has-very-light-gray-background-color {
+            background-color: #eee
+        }
+
+        :root .has-very-dark-gray-background-color {
+            background-color: #313131
+        }
+
+        :root .has-very-light-gray-color {
+            color: #eee
+        }
+
+        :root .has-very-dark-gray-color {
+            color: #313131
+        }
+
+        :root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background {
+            background: linear-gradient(135deg, #00d084, #0693e3)
+        }
+
+        :root .has-purple-crush-gradient-background {
+            background: linear-gradient(135deg, #34e2e4, #4721fb 50%, #ab1dfe)
+        }
+
+        :root .has-hazy-dawn-gradient-background {
+            background: linear-gradient(135deg, #faaca8, #dad0ec)
+        }
+
+        :root .has-subdued-olive-gradient-background {
+            background: linear-gradient(135deg, #fafae1, #67a671)
+        }
+
+        :root .has-atomic-cream-gradient-background {
+            background: linear-gradient(135deg, #fdd79a, #004a59)
+        }
+
+        :root .has-nightshade-gradient-background {
+            background: linear-gradient(135deg, #330968, #31cdcf)
+        }
+
+        :root .has-midnight-gradient-background {
+            background: linear-gradient(135deg, #020381, #2874fc)
+        }
+
+        .has-regular-font-size {
+            font-size: 1em
+        }
+
+        .has-larger-font-size {
+            font-size: 2.625em
+        }
+
+        .has-normal-font-size {
+            font-size: var(--wp--preset--font-size--normal)
+        }
+
+        .has-huge-font-size {
+            font-size: var(--wp--preset--font-size--huge)
+        }
+
+        .has-text-align-center {
+            text-align: center
+        }
+
+        .has-text-align-left {
+            text-align: left
+        }
+
+        .has-text-align-right {
+            text-align: right
+        }
+
+        #end-resizable-editor-section {
+            display: none
+        }
+
+        .aligncenter {
+            clear: both
+        }
+
+        .items-justified-left {
+            justify-content: flex-start
+        }
+
+        .items-justified-center {
+            justify-content: center
+        }
+
+        .items-justified-right {
+            justify-content: flex-end
+        }
+
+        .items-justified-space-between {
+            justify-content: space-between
+        }
+
+        .screen-reader-text {
+            border: 0;
+            clip-path: inset(50%);
+            height: 1px;
+            margin: -1px;
+            overflow: hidden;
+            padding: 0;
+            position: absolute;
+            width: 1px;
+            word-wrap: normal !important
+        }
+
+        .screen-reader-text:focus {
+            background-color: #ddd;
+            clip-path: none;
+            color: #444;
+            display: block;
+            font-size: 1em;
+            height: auto;
+            left: 5px;
+            line-height: normal;
+            padding: 15px 23px 14px;
+            text-decoration: none;
+            top: 5px;
+            width: auto;
+            z-index: 100000
+        }
+
+        html :where(.has-border-color) {
+            border-style: solid
+        }
+
+        html :where([style*=border-top-color]) {
+            border-top-style: solid
+        }
+
+        html :where([style*=border-right-color]) {
+            border-right-style: solid
+        }
+
+        html :where([style*=border-bottom-color]) {
+            border-bottom-style: solid
+        }
+
+        html :where([style*=border-left-color]) {
+            border-left-style: solid
+        }
+
+        html :where([style*=border-width]) {
+            border-style: solid
+        }
+
+        html :where([style*=border-top-width]) {
+            border-top-style: solid
+        }
+
+        html :where([style*=border-right-width]) {
+            border-right-style: solid
+        }
+
+        html :where([style*=border-bottom-width]) {
+            border-bottom-style: solid
+        }
+
+        html :where([style*=border-left-width]) {
+            border-left-style: solid
+        }
+
+        html :where(img[class*=wp-image-]) {
+            height: auto;
+            max-width: 100%
+        }
+
+        :where(figure) {
+            margin: 0 0 1em
+        }
+
+        html :where(.is-position-sticky) {
+            --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height, 0px)
+        }
+
+        @media screen and (max-width:600px) {
+            html :where(.is-position-sticky) {
+                --wp-admin--admin-bar--position-offset: 0px
+            }
+        }
+    </style>
+    <style id='classic-theme-styles-inline-css'>
+        /*! This file is auto-generated */
+
+        .wp-block-button__link {
+            color: #fff;
+            background-color: #32373c;
+            border-radius: 9999px;
+            box-shadow: none;
+            text-decoration: none;
+            padding: calc(.667em + 2px) calc(1.333em + 2px);
+            font-size: 1.125em
+        }
+
+        .wp-block-file__button {
+            background: #32373c;
+            color: #fff;
+            text-decoration: none
+        }
+    </style>
+    <link rel='stylesheet' id='webb-yates-2025-css' href='style.css' />
+    <link rel="https://api.w.org/" href="https://webbyates.com/wp-json/" />
+    <link rel="alternate" title="JSON" type="application/json" href="https://webbyates.com/wp-json/wp/v2/pages/30" />
+    <link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://webbyates.com/xmlrpc.php?rsd" />
+    <meta name="generator" content="WordPress 6.8.3" />
+    <link rel="canonical" href="https://webbyates.com/" />
+    <link rel='shortlink' href='https://webbyates.com/' />
+    <link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://webbyates.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwebbyates.com%2F" />
+    <link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://webbyates.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwebbyates.com%2F&#038;format=xml" />
+    <link rel="icon" href="https://webbyates.com/wp-content/uploads/2025/03/cropped-favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" href="https://webbyates.com/wp-content/uploads/2025/03/cropped-favicon-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="https://webbyates.com/wp-content/uploads/2025/03/cropped-favicon-180x180.png" />
+    <meta name="msapplication-TileImage" content="https://webbyates.com/wp-content/uploads/2025/03/cropped-favicon-270x270.png" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2FJQLPB5H5"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-2FJQLPB5H5');
+    </script>
+</head>
+
+<body class="home wp-singular page-template-default page page-id-30 wp-theme-webb-yates-2025">
+    <header class="site-header">
+        <div class="wrap flex spacious">
+            <div class="site-header__options flex">
+                <a class="nav-icon" href="#nav">
+                    <div class="nav-icon__active"></div>
+                    <span class="screen-reader-text">Menu</span>
+                </a>
+                <a class="site-header__search-toggle desktop" href="#search">Search</a>
+            </div>
+
+            <div class="site-header__search text:5 desktop">
+                <form role="search" method="get" class="search-form" action="https://webbyates.com/">
+                    <label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+				</label>
+                    <input type="submit" class="search-submit" value="Search" />
+                </form>
+            </div>
+
+            <div class="site-logo__animated">
+                <a class="site-logo" href="https://webbyates.com">
+						<span class="site-logo__webb">
+							<!-- <img src="https://webbyates.com/wp-content/themes/webb-yates-2025/images/webb.svg" alt="Webb Yates Engineers" /> -->
+							<svg width="91.3" height="25" viewBox="0 0 107 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M80.7002 28.904C81.1033 28.2859 81.5602 27.3722 82.0708 26.1628C82.6083 24.9534 83.1324 23.65 83.643 22.2525L90.3349 3.91031C90.6305 3.10406 90.6977 2.33812 90.5364 1.6125C90.3752 0.886875 90.2139 0.389688 90.0527 0.120939V0H94.9708L103.759 23.1393C104.216 24.3487 104.659 25.4237 105.089 26.3643C105.519 27.305 105.99 28.1515 106.5 28.904V29.025H99.8889V28.904C99.9964 28.3665 100.05 27.5603 100.05 26.4853C100.05 25.4103 99.8217 24.2815 99.3649 23.099L97.8733 19.1081H86.5052L85.4571 21.9703C84.9464 23.3947 84.7314 24.7518 84.8121 26.0418C84.9196 27.305 85.0539 28.2456 85.2152 28.8637V29.025H80.7002V28.904ZM87.0696 17.5762H97.2686L92.0683 3.74906L87.0696 17.5762Z" fill="#252422"/>
+                                <path d="M59.0161 5.80499V0H82.6392V5.80499H82.5183C82.2495 5.58999 81.8867 5.25406 81.4298 4.79718C80.973 4.34031 80.4489 3.85656 79.8576 3.34593C79.2664 2.83531 78.6348 2.40531 77.963 2.05593C77.2911 1.67969 76.6058 1.49156 75.907 1.49156H72.8836V23.3006C72.8836 24.4562 72.9911 25.5581 73.2061 26.6062C73.4211 27.6543 73.5823 28.4203 73.6898 28.904V29.025H68.0461V28.904C68.1536 28.4203 68.3149 27.6543 68.5299 26.6062C68.7449 25.5581 68.8524 24.4562 68.8524 23.3006V1.49156H65.7886C65.0899 1.49156 64.4045 1.67969 63.7327 2.05593C63.0608 2.40531 62.4292 2.83531 61.838 3.34593C61.2467 3.85656 60.7227 4.34031 60.2658 4.79718C59.8089 5.25406 59.4461 5.58999 59.1774 5.80499H59.0161Z" fill="#252422"/>
+                                <path d="M33.3877 5.80499V0H57.0108V5.80499H56.8899C56.6211 5.58999 56.2583 5.25406 55.8014 4.79718C55.3445 4.34031 54.8205 3.85656 54.2292 3.34593C53.638 2.83531 53.0064 2.40531 52.3345 2.05593C51.6627 1.67969 50.9774 1.49156 50.2786 1.49156H47.2552V23.3006C47.2552 24.4562 47.3627 25.5581 47.5777 26.6062C47.7927 27.6543 47.9539 28.4203 48.0614 28.904V29.025H42.4177V28.904C42.5252 28.4203 42.6864 27.6543 42.9014 26.6062C43.1164 25.5581 43.2239 24.4562 43.2239 23.3006V1.49156H40.1602C39.4614 1.49156 38.7761 1.67969 38.1043 2.05593C37.4324 2.40531 36.8008 2.83531 36.2096 3.34593C35.6183 3.85656 35.0943 4.34031 34.6374 4.79718C34.1805 5.25406 33.8177 5.58999 33.5489 5.80499H33.3877Z" fill="#252422"/>
+                                <path d="M30.292 28.904V29.025H24.6079V28.904C24.7154 28.4203 24.8767 27.6543 25.0917 26.6062C25.3067 25.5581 25.4142 24.4562 25.4142 23.3006V5.72437C25.4142 4.54187 25.3067 3.44 25.0917 2.41875C24.8767 1.37062 24.7154 0.604687 24.6079 0.120939V0H30.292V0.120939C30.1845 0.604687 30.0098 1.37062 29.7679 2.41875C29.5529 3.44 29.4454 4.54187 29.4454 5.72437V23.3006C29.4454 24.4562 29.5529 25.5581 29.7679 26.6062C30.0098 27.6543 30.1845 28.4203 30.292 28.904Z" fill="#252422"/>
+                                <path d="M0.5 0.120939V0H11.7875C13.6687 0 15.3081 0.403124 16.7056 1.20937C18.13 1.98875 19.2319 3.05031 20.0112 4.39406C20.8175 5.71093 21.2206 7.18905 21.2206 8.82842C21.2206 10.6828 20.7368 12.2819 19.7693 13.6256C18.8019 14.9694 17.5253 16.004 15.9397 16.7297C14.354 17.4553 12.6072 17.8181 10.699 17.8181H5.37781V23.3006C5.37781 24.4562 5.48531 25.5581 5.70031 26.6062C5.94218 27.6543 6.11687 28.4203 6.22437 28.904V29.025H0.5V28.904C0.634375 28.4203 0.809062 27.6543 1.02406 26.6062C1.23906 25.5581 1.34656 24.4562 1.34656 23.3006V5.72437C1.34656 4.54187 1.23906 3.44 1.02406 2.41875C0.809062 1.37062 0.634375 0.604687 0.5 0.120939ZM10.2959 16.2459C11.6665 16.2459 12.849 15.91 13.8434 15.2381C14.8378 14.5662 15.5903 13.6659 16.1009 12.5372C16.6384 11.4084 16.9072 10.1722 16.9072 8.82842C16.9072 7.5653 16.6653 6.3828 16.1815 5.28093C15.6978 4.17906 14.9722 3.29218 14.0047 2.62031C13.064 1.92156 11.9084 1.57218 10.5378 1.57218H5.37781V16.2459H10.2959Z" fill="#252422"/>
+                                </svg>
+                                
+
+						</span>
+						<span class="site-logo__yates">
+							<!-- <img src="https://webbyates.com/wp-content/themes/webb-yates-2025/images/yates.svg" alt="Webb Yates Engineers" /> -->
+							<svg width="131.48" height="25" viewBox="0 0 153 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M127.587 28.4319C127.979 27.8322 128.422 26.9457 128.917 25.7724C129.439 24.5991 129.947 23.3345 130.442 21.9787L136.935 4.18337C137.222 3.40116 137.287 2.65806 137.13 1.95407C136.974 1.25008 136.817 0.767717 136.661 0.506981V0.389648H141.433L149.959 22.8391C150.402 24.0124 150.832 25.0553 151.249 25.9679C151.666 26.8805 152.123 27.7018 152.618 28.4319V28.5492H146.204V28.4319C146.308 27.9104 146.36 27.1282 146.36 26.0853C146.36 25.0423 146.139 23.9472 145.696 22.8L144.248 18.928H133.219L132.202 21.7049C131.707 23.0868 131.498 24.4035 131.577 25.655C131.681 26.8805 131.811 27.7931 131.968 28.3928V28.5492H127.587V28.4319ZM133.767 17.4418H143.662L138.617 4.02693L133.767 17.4418Z" fill="#252422"/>
+                                <path d="M121.929 28.5492C121.59 28.1842 121.199 27.5845 120.755 26.7501C120.312 25.9158 119.856 24.9902 119.387 23.9733C118.917 22.9303 118.474 21.9526 118.057 21.04C117.457 19.632 116.701 18.4457 115.788 17.4809C114.902 16.4901 113.846 15.8644 112.62 15.6036H108.67V22.9955C108.67 24.1167 108.775 25.1857 108.983 26.2026C109.218 27.2195 109.387 27.9626 109.492 28.4319V28.5492H103.977V28.4319C104.081 27.9626 104.238 27.2195 104.446 26.2026C104.655 25.1857 104.759 24.1167 104.759 22.9955V5.94334C104.759 4.7961 104.655 3.72708 104.446 2.73628C104.238 1.71941 104.081 0.976306 103.977 0.506981V0.389648H115.006C117.718 0.389648 119.895 1.05453 121.538 2.38428C123.206 3.68797 124.041 5.50009 124.041 7.82065C124.041 9.98476 123.35 11.6796 121.968 12.905C120.612 14.1305 118.891 14.8866 116.805 15.1734C117.796 15.4602 118.67 15.9165 119.426 16.5423C120.208 17.1681 120.873 18.0155 121.42 19.0845C122.229 20.7271 122.88 22.096 123.376 23.1911C123.897 24.2862 124.393 25.2379 124.862 26.0461C125.331 26.8544 125.931 27.6366 126.661 28.3928V28.5492H121.929ZM113.833 1.71941H108.67V14.1957H113.559C115.41 14.1957 116.91 13.6872 118.057 12.6703C119.23 11.6535 119.817 10.076 119.817 7.93798C119.817 5.87816 119.282 4.32677 118.213 3.28383C117.144 2.24088 115.684 1.71941 113.833 1.71941ZM109.922 15.5645C110.026 15.5645 110.104 15.5515 110.157 15.5254C110.104 15.5515 110.026 15.5645 109.922 15.5645Z" fill="#252422"/>
+                                <path d="M76.8662 28.4319C77.2573 27.8322 77.7006 26.9457 78.196 25.7724C78.7174 24.5991 79.2259 23.3345 79.7213 21.9787L86.2136 4.18337C86.5004 3.40116 86.5656 2.65806 86.4092 1.95407C86.2527 1.25008 86.0963 0.767717 85.9398 0.506981V0.389648H90.7113L99.2374 22.8391C99.6807 24.0124 100.111 25.0553 100.528 25.9679C100.945 26.8805 101.402 27.7018 101.897 28.4319V28.5492H95.4828V28.4319C95.5871 27.9104 95.6393 27.1282 95.6393 26.0853C95.6393 25.0423 95.4176 23.9472 94.9744 22.8L93.5273 18.928H82.4981L81.4813 21.7049C80.9859 23.0868 80.7773 24.4035 80.8555 25.655C80.9598 26.8805 81.0901 27.7931 81.2466 28.3928V28.5492H76.8662V28.4319ZM83.0457 17.4418H92.9406L87.8954 4.02693L83.0457 17.4418Z" fill="#252422"/>
+                                <path d="M57.3954 28.4319V28.5492H51.8809V28.4319C51.9852 27.9626 52.1416 27.2195 52.3502 26.2026C52.5588 25.1857 52.6631 24.1167 52.6631 22.9955V5.94334C52.6631 4.7961 52.5588 3.72708 52.3502 2.73628C52.1416 1.71941 51.9852 0.976306 51.8809 0.506981V0.389648H57.3954V0.506981C57.2911 0.976306 57.1217 1.71941 56.887 2.73628C56.6784 3.72708 56.5741 4.7961 56.5741 5.94334V13.5308H70.0281V5.94334C70.0281 4.7961 69.9238 3.72708 69.7153 2.73628C69.5067 1.71941 69.3502 0.976306 69.2459 0.506981V0.389648H74.7214V0.506981C74.6171 0.976306 74.4607 1.71941 74.2521 2.73628C74.0435 3.72708 73.9392 4.7961 73.9392 5.94334V22.9955C73.9392 24.1167 74.0435 25.1857 74.2521 26.2026C74.4607 27.2195 74.6171 27.9626 74.7214 28.4319V28.5492H69.2459V28.4319C69.3502 27.9626 69.5067 27.2195 69.7153 26.2026C69.9238 25.1857 70.0281 24.1167 70.0281 22.9955V15.0561H56.5741V22.9955C56.5741 24.1167 56.6784 25.1857 56.887 26.2026C57.1217 27.2195 57.2911 27.9626 57.3954 28.4319Z" fill="#252422"/>
+                                <path d="M31.0414 28.4319V28.5492H25.5269V28.4319C25.6312 27.9626 25.7876 27.2195 25.9962 26.2026C26.2048 25.1857 26.3091 24.1167 26.3091 22.9955V5.94334C26.3091 4.7961 26.2048 3.72708 25.9962 2.73628C25.7876 1.71941 25.6312 0.976306 25.5269 0.506981V0.389648H31.0414V0.506981C30.9371 0.976306 30.7677 1.71941 30.533 2.73628C30.3244 3.72708 30.2201 4.7961 30.2201 5.94334V13.5308H43.6741V5.94334C43.6741 4.7961 43.5698 3.72708 43.3613 2.73628C43.1527 1.71941 42.9962 0.976306 42.8919 0.506981V0.389648H48.3674V0.506981C48.2631 0.976306 48.1067 1.71941 47.8981 2.73628C47.6895 3.72708 47.5852 4.7961 47.5852 5.94334V22.9955C47.5852 24.1167 47.6895 25.1857 47.8981 26.2026C48.1067 27.2195 48.2631 27.9626 48.3674 28.4319V28.5492H42.8919V28.4319C42.9962 27.9626 43.1527 27.2195 43.3613 26.2026C43.5698 25.1857 43.6741 24.1167 43.6741 22.9955V15.0561H30.2201V22.9955C30.2201 24.1167 30.3244 25.1857 30.533 26.2026C30.7677 27.2195 30.9371 27.9626 31.0414 28.4319Z" fill="#252422"/>
+                                <path d="M13.0238 29.02C11.2247 29.02 9.54297 28.668 7.97855 27.964C6.41412 27.26 5.03222 26.2692 3.83283 24.9916C2.63344 23.6879 1.69479 22.1496 1.01687 20.3766C0.338958 18.6036 0 16.648 0 14.51C0 12.3459 0.325921 10.3773 0.977763 8.60431C1.65568 6.8313 2.59433 5.30599 3.79372 4.02838C4.99311 2.7247 6.38805 1.7339 7.97855 1.05598C9.56904 0.351995 11.2899 0 13.1411 0C14.4187 0 15.8137 0.169479 17.326 0.508437C18.8643 0.847394 20.4157 1.31672 21.9801 1.91641V7.15722H21.7454C21.1458 6.24464 20.4287 5.35814 19.5944 4.49771C18.76 3.63728 17.8214 2.92025 16.7784 2.34663C15.7355 1.77301 14.6013 1.4862 13.3758 1.4862C12.0721 1.4862 10.8727 1.82516 9.77763 2.50307C8.68253 3.18099 7.73085 4.11964 6.92256 5.31903C6.14035 6.49234 5.52762 7.86121 5.08437 9.42563C4.64111 10.9901 4.41949 12.6718 4.41949 14.4709C4.41949 16.296 4.65415 18.0039 5.12348 19.5944C5.61888 21.1588 6.28376 22.5407 7.11811 23.7401C7.95247 24.9395 8.9172 25.8781 10.0123 26.556C11.1074 27.2079 12.2546 27.5338 13.454 27.5338C14.497 27.5338 15.5269 27.2731 16.5437 26.7516C17.5606 26.204 18.5123 25.5001 19.3988 24.6396C20.3114 23.7531 21.0936 22.8145 21.7454 21.8237H21.9801V27.1036C20.5982 27.6251 19.1381 28.0813 17.5997 28.4725C16.0614 28.8375 14.5361 29.02 13.0238 29.02Z" fill="#252422"/>
+                                </svg>
+                                
+						</span>
+					</a>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="site-nav transition-handler" id="nav">
+        <div class="site-nav__panel wrap bg:taupe flex">
+            <div class="flex">
+                <form role="search" method="get" class="search-form" action="https://webbyates.com/">
+                    <label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+				</label>
+                    <input type="submit" class="search-submit" value="Search" />
+                </form>
+                <ul class="font:larken text:nav">
+                    <li><a href="https://webbyates.com/about/">About</a></li>
+                    <li><a href="https://webbyates.com/sustainability/">Sustainability</a></li>
+                    <li><a href="https://webbyates.com/team/">Team</a></li>
+                    <li><a href="https://webbyates.com/news/">News</a></li>
+                    <li><a href="https://webbyates.com/careers/">Careers</a></li>
+                    <li><a href="https://webbyates.com/contact/">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-nav__underlay"></div>
+    </nav>
+
+    <main id="content">
+
+        <style type="text/css">
+            :root {
+                --gradient: 0.6;
+            }
+        </style>
+
+        <section class="project__lead project__lead--landing header:light">
+            <a href="https://webbyates.com/projects/paradise/">
+                <figure data-reveal>
+                    <video class="desktop cover" autoplay loop muted src="https://res.cloudinary.com/db1i46uiv/video/upload/v1760811018/521752_Forest_Sun_1280x720_m3rrhh.mp4"></video>
+                    <video class="mobile cover" autoplay loop muted src="https://res.cloudinary.com/db1i46uiv/video/upload/v1760811018/521752_Forest_Sun_1280x720_m3rrhh.mp4"></video>
+                </figure>
+            </a>
+
+            <div data-reveal class="project__lead--title flex">
+                <h1 class="font:larken text:10 colour:light">Protecting Nature, Nurturing Communities — The Pittachhara Conservation Way</h1>
+            </div>
+
+            <div class="project__lead--landing-details">
+                <h2 class="font:geograph-bd text:5 colour:light">Pittachhara</h2>
+
+                <p class="colour:light">Bangladesh’s Only Privately Protected Natural Sanctuary</p>
+            </div>
+
+            <ul data-reveal class="project__lead--categories flex">
+                <li><a href="https://webbyates.com/projects/?sector=offices" class="tag bg:peach text:2">Donate</a></li>
+            </ul>
+        </section>
+
+        <section class="project-thumbnails ">
+            <div class="wrap">
+
+                <div class="project-thumbnail project-thumbnail__alignment:right project-thumbnail__columns:six">
+                    <a data-reveal data-reveal >
+                        <figure class="format format:landscape">
+                            <img
+                              class="cover"
+                              width="2000"
+                              height="1546"
+                              src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760871918/vlcsnap-2025-10-19-17h03m45s837_hxvfve.png"
+                              alt="Webb Yates Engineers — Home"
+                            />
+                            <video
+                              class="cover"
+                              src="https://res.cloudinary.com/db1i46uiv/video/upload/v1760871880/3744556-sd_960_540_30fps_tfxdhk.mp4"
+                              preload="metadata"
+                              playsinline
+                              autoplay
+                              muted
+                              style="display: none; "
+                            ></video>
+                          </figure>
+                          
+                          <script>
+                            const figure = document.querySelector(".format.format\\:landscape");
+                            const img = figure.querySelector("img");
+                            const video = figure.querySelector("video");
+                          
+                            figure.addEventListener("mouseenter", () => {
+                              img.style.display = "none";
+                              video.style.display = "block";
+                              video.currentTime = 0;
+                              video.play();
+                            });
+                          
+                            figure.addEventListener("mouseleave", () => {
+                              video.pause();
+                              video.style.display = "none";
+                              img.style.display = "block";
+                            });
+                          </script>
+                          
+
+                        <div data-reveal class="project-thumbnail__details">
+                            <h2 class="font:geograph-bd text:5">Bangladesh’s Hidden Forest</h2>
+
+                            <p class="text:5 desktop">Discover the country’s only privately protected forest and its inspiring conservation story. </p>
+                        </div>
+                    </a>
+
+                    <div data-reveal data-reveal class="project-thumbnail__tags">
+                        <ul class="tags flex">
+                            <li>
+                                <a class="tag bg:peach text:2">Pittachhara</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-thumbnail project-thumbnail__alignment:left project-thumbnail__columns:four">
+                    <a data-reveal data-reveal>
+                        <figure class="format format:portrait">
+                            <img
+                              class="cover"
+                              width="2000"
+                              height="1546"
+                              src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760872568/vlcsnap-2025-10-19-17h15m52s236_rdqlxy.png"
+                              alt="Webb Yates Engineers — Home"
+                            />
+                            <video
+                              class="cover"
+                              src="https://res.cloudinary.com/db1i46uiv/video/upload/v1760872584/12924538_720_1280_24fps_pzgwe9.mp4"
+                              preload="metadata"
+                              playsinline
+                              autoplay
+                              muted
+                              style="display: none; "
+                            ></video>
+                          </figure>
+                          <script>
+                            const figure2 = document.querySelector(".format.format\\:portrait");
+                            const img2 = figure2.querySelector("img");
+                            const video2 = figure2.querySelector("video");
+                          
+                            figure2.addEventListener("mouseenter", () => {
+                              img2.style.display = "none";
+                              video2.style.display = "block";
+                              video2.currentTime = 0;
+                              video2.play();
+                            });
+                          
+                            figure2.addEventListener("mouseleave", () => {
+                              video2.pause();
+                              video2.style.display = "none";
+                              img2.style.display = "block";
+                            });
+                          </script>
+
+                        <div data-reveal class="project-thumbnail__details">
+                            <h2 class="font:geograph-bd text:5">Rewilding Pittachhara</h2>
+
+                            <p class="text:5 desktop">How a small team is restoring nature and hope in Bangladesh’s Hill Tracts.</p>
+                        </div>
+                    </a>
+
+                    <div data-reveal data-reveal class="project-thumbnail__tags">
+                        <ul class="tags flex">
+                            <li>
+                                <a class="tag bg:peach text:2">Pittachhara</a>
+                            </li>
+                           
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-thumbnail project-thumbnail__alignment:left project-thumbnail__columns:eight">
+                    <a data-reveal data-reveal>
+                        <figure class="format format:landscape">
+                            <img
+                              class="cover"
+                              width="2000"
+                              height="1546"
+                              src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760873327/vlcsnap-2025-10-19-17h27m16s042_xpapbj.png"
+                              alt="Webb Yates Engineers — Home"
+                            />
+                            <video
+                              class="cover"
+                              src="https://res.cloudinary.com/db1i46uiv/video/upload/v1760873302/3842814-sd_960_540_30fps_dgukch.mp4"
+                              preload="metadata"
+                              playsinline
+                              autoplay
+                              muted
+                              style="display: none;"
+                            ></video>
+                          </figure>
+                          <script>
+                          const figureRhodes = document.querySelector('.project-thumbnail__columns\\:eight figure');
+                          const imgRhodes = figureRhodes.querySelector("img");
+                          const videoRhodes = figureRhodes.querySelector("video");
+
+                          figureRhodes.addEventListener("mouseenter", () => {
+                              imgRhodes.style.display = "none";
+                              videoRhodes.style.display = "block";
+                              videoRhodes.currentTime = 0;
+                              videoRhodes.play();
+                          });
+
+                          figureRhodes.addEventListener("mouseleave", () => {
+                              videoRhodes.pause();
+                              videoRhodes.style.display = "none";
+                              imgRhodes.style.display = "block";
+                          });
+                        </script>
+                          
+                         
+
+                        <div data-reveal class="project-thumbnail__details">
+                            <h2 class="font:geograph-bd text:5">Nature Meets Community</h2>
+
+                            <p class="text:5 desktop">Explore how Pittachhara blends forest conservation with local livelihood empowerment.</p>
+                        </div>
+                    </a>
+
+                    <div data-reveal data-reveal class="project-thumbnail__tags">
+                        <ul class="tags flex">
+                            <li>
+                                <a class="tag bg:peach text:2">Pittachhara</a>
+                            </li>
+                          
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- <div class="project-thumbnail project-thumbnail__alignment:right project-thumbnail__columns:four">
+                    <a data-reveal data-reveal href="https://webbyates.com/projects/stone-space-frame/">
+                        <figure class="format format:portrait">
+                            <img class="cover" width="2000" height="1333" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy="https://webbyates.com/wp-content/uploads/2025/02/J5650_N28_website.jpg" alt="Webb Yates Engineers &mdash; Home">
+                        </figure>
+
+                        <div data-reveal class="project-thumbnail__details">
+                            <h2 class="font:geograph-bd text:5">Stone Space Frame</h2>
+
+                            <p class="text:5 desktop">A showcase of the elegant forms that can be created using post-tensioned stone, featured in the 2024 RA Summer Exhibition.</p>
+                        </div>
+                    </a>
+
+                    <div data-reveal data-reveal class="project-thumbnail__tags">
+                        <ul class="tags flex">
+                            <li>
+                                <a href="https://webbyates.com/projects/?sector=events-and-exhibitions" class="tag bg:peach text:2">Events and Exhibitions</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-thumbnail project-thumbnail__alignment:left project-thumbnail__columns:six">
+                    <a data-reveal data-reveal href="https://webbyates.com/projects/tbc-london/">
+                        <figure class="format format:landscape">
+                            <img class="cover" width="2000" height="1334" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy="https://webbyates.com/wp-content/uploads/2025/09/J3656_N23_website.jpg" alt="Webb Yates Engineers &mdash; Home">
+                        </figure>
+
+                        <div data-reveal class="project-thumbnail__details">
+                            <h2 class="font:geograph-bd text:5">TBC London</h2>
+
+                            <p class="text:5 desktop">A net-zero commercial retrofit that reused 20 tonnes of 100-year old steel.</p>
+                        </div>
+                    </a>
+
+                    <div data-reveal data-reveal class="project-thumbnail__tags">
+                        <ul class="tags flex">
+                            <li>
+                                <a href="https://webbyates.com/projects/?sector=offices" class="tag bg:peach text:2">Offices</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div> -->
+
+            </div>
+        </section>
+
+        <style type="text/css">
+            :root {
+                --gradient-fw: 0.3;
+            }
+        </style>
+
+
+        <section class="full-width-feature">
+            <figure data-reveal class="format">
+                <img class="desktop cover" width="2000" height="2438" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875346/johannes-andersson-UCd78vfC8vU-unsplash_m2ytq2.jpg" alt="Webb Yates Engineers &mdash; Home">
+                <img class="mobile cover" width="2000" height="2438" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875346/johannes-andersson-UCd78vfC8vU-unsplash_m2ytq2.jpg" alt="Webb Yates Engineers &mdash; Home">
+            </figure>
+
+            <div class="full-width-feature__content flex spacious">
+                <header>
+                    <p>
+                        <span class="font:larken text:11 colour:light">About Pittachhara</span>
+
+                    </p>
+                </header>
+
+                <div>
+                    <div class="text:5 colour:light copy copy:rg">
+                        <p>The Pittachhara Conservation Initiative (PCI) is Bangladesh’s first and only privately protected forest, founded to restore biodiversity and uplift rural communities in the Chattogram Hill Tracts. Through reforestation, wildlife conservation, education, healthcare, and sustainable livelihoods, PCI bridges the gap between nature and people—proving that conservation and community growth can thrive together.</p>
+                    </div>
+
+                    <a class="button text:subnav" href="https://webbyates.com/landing-pages/20-years/" target="_self">See More</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="featured-news">
+            <header data-reveal class="wrap">
+                <h2 class="font:larken text:11">News</h2>
+            </header>
+
+            <div class="featured-news__articles">
+                <div class="featured-news__panel flex">
+                    <div>
+                        <a class="featured-news__link">
+                            <figure class="format format:square" data-reveal>
+                                <img class="cover" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875541/anna-storsul-8fWlDTT4qZI-unsplash_mjymkm.jpg" alt="Webb Yates Engineers &mdash; Home">
+                            </figure>
+                        </a>
+                    </div>
+                    <div class="flex">
+                        <div data-reveal>
+                            <div class="featured-news__meta flex">
+                                <a href="https://webbyates.com/news/categories/events/" class="text:3 tag bg:taupe">Events</a>
+
+                                <p class="text:3">09.10.25</p>
+                            </div>
+                            <a href="https://webbyates.com/news/whats-happening-with-structural-timber/" class="featured-news__link">
+                                <div>
+                                    <h2 class="font:geograph-bd text:6">Pittachhara Medical Centre Expands Rural Healthcare Access</h2>
+
+                                    <div class="text:6">The Pittachhara Medical Centre continues to serve both indigenous and Bengali communities with free healthcare and maternal services.</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+
+                <ul data-reveal class="featured-news__list">
+
+                    <li data-reveal class="featured-article">
+                        <div class="flex">
+                            <div class="featured-article__tag">
+                                <p><a class="tag text:3 bg:taupe" href="https://webbyates.com/news/categories/news/">News</a></p>
+                            </div>
+                            <h2 class="featured-article__title font:geograph-bd text:5">Pittachhara Wins Balipara Foundation Award for Rewilding 2023</h2>
+                        </div>
+                        <a class="flex" href="https://webbyates.com/news/steve-webb-on-urban-forecast/"></a>
+                        <figure class="format format:landscape">
+                            <img decoding="async" class="cover" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875900/sutirta-budiman-i6_Wtdsu4Tg-unsplash_yedy4r.jpg" alt="Steve Webb on Urban Forecast">
+                        </figure>
+                    </li>
+
+                    <li data-reveal class="featured-article">
+                        <div class="flex">
+                            <div class="featured-article__tag">
+                                <p><a class="tag text:3 bg:taupe" href="https://webbyates.com/news/categories/news/">News</a></p>
+                            </div>
+                            <h2 class="featured-article__title font:geograph-bd text:5">Pittachhara Showcased at OECM Conference in Bangkok</h2>
+                        </div>
+                        <a class="flex" href="https://webbyates.com/news/three-projects-shortlisted-for-new-london-awards/"></a>
+                        <figure class="format format:landscape">
+                            <img decoding="async" class="cover" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875922/krzysztof-niewolny-SMcHWjhWaOY-unsplash_z3wl6c.jpg" alt="Three projects shortlisted for New London Awards">
+                        </figure>
+                    </li>
+
+                    <li data-reveal class="featured-article">
+                        <div class="flex">
+                            <div class="featured-article__tag">
+                                <p><a class="tag text:3 bg:taupe" href="https://webbyates.com/news/categories/events/">Events</a></p>
+                            </div>
+                            <h2 class="featured-article__title font:geograph-bd text:5">New Collaboration with BFRI for Long-Term Ecological Research</h2>
+                        </div>
+                        <a class="flex" href="https://webbyates.com/news/lessons-from-aj-retrofit-live/"></a>
+                        <figure class="format format:landscape">
+                            <img decoding="async" class="cover" src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760875924/igor-talanov-SeVOHQ4FQYQ-unsplash_uyla0h.jpg" alt="Lessons from AJ Retrofit Live">
+                        </figure>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="news-feature news-feature:chestnut">
+            <div class="news-feature__wrap">
+                <figure class="format format:full" data-reveal>
+                    <img class="cover" width="2000" height="1546" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy="https://res.cloudinary.com/db1i46uiv/image/upload/v1760876120/hidde-rensink-Erzyy3Gy2LU-unsplash_kxsjqw.jpg" alt="Webb Yates Engineers &mdash; Home">
+
+
+                </figure>
+                <div class="news-feature__content flex spacious">
+                    <header data-reveal>
+                        <p class="font:larken text:11 colour:light">Join us in restoring forests, saving wildlife, and empowering communities in the heart of Bangladesh.</p>
+                    </header>
+
+                    <div data-reveal>
+                        <div class="news-feature__split-text orphan">
+                            <p class="uppercase text:7">Mahfuz Ahmed Russel</p>
+
+                        </div>
+                        <div class="news-feature__standfirst">
+                            <div>
+                                <p>Donate today to help protect Pittachhara and preserve Bangladesh’s natural heritage.</p>
+                            </div>
+
+                            <a class="button text:subnav" href="https://webbyates.com/news/the-engineering-that-sets-niwa-house-apart/" target="_self">Donate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap grid grid:4">
+
+            <div class="address">
+                <p class="font:geograph-md">Dhaka</p>
+
+                <address>
+				<a target="_blank" rel="noreferrer" href="https://maps.google.com/maps?q=14 Wharf Road
+London N1 7RW">
+					<p>14 Wari Road<br />
+Dhaka</p>
+				</a>
+			</address>
+
+                <p> <a href="020-3696-1550">0177 616 9668</a>
+                </p>
+
+                <p> <a href="mailto:&#108;on&#100;on&#64;we&#98;bya&#116;&#101;s&#46;&#99;&#111;m">dhaka@pittachhara.com</a>
+                </p>
+            </div>
+
+            <div class="address">
+                <p class="font:geograph-md">Chittagong</p>
+
+                <address>
+				<a target="_blank" rel="noreferrer" href="https://maps.google.com/maps?q=10 Tenby Street
+Birmingham B1 3AJ">
+					<p>Agrabad Commercial Area<br />
+Chittagong</p>
+				</a>
+			</address>
+
+                <p> <a href="0121-726-7670">0121 726 7670</a>
+                </p>
+
+                <p> <a href="mailto:&#98;irmi&#110;&#103;&#104;&#97;&#109;&#64;&#119;&#101;b&#98;&#121;&#97;&#116;e&#115;&#46;&#99;&#111;m">chittagong@pittachhara.com</a>
+                </p>
+            </div>
+            <div class="networks">
+                <p class="font:geograph-md">Follow</p>
+                <ul>
+                    <li><a target="_blank" rel="noreferrer" href="https://www.instagram.com/webbyates/?hl=en-gb">Instagram</a></li>
+                    <li><a target="_blank" rel="noreferrer" href="https://uk.linkedin.com/company/webb-yates-engineers">LinkedIn</a></li>
+
+                </ul>
+            </div>
+            <a href="https://webbyates.com" class="site-footer__logo">
+				<img src="https://res.cloudinary.com/db1i46uiv/image/upload/v1760877064/Group_15_zbqn4g.svg" alt="Webb Yates Engineers">
+			</a>
+        </div>
+        <div class="wrap grid grid:4">
+            <p class="text:1 desktop">&copy; Pittachhara 2025</p>
+            <div class="flex">
+                <p class="text:1 mobile">&copy; Pittachhara 2025</p>
+                <ul class="text:1">
+                    <li><a rel="privacy-policy" href="https://webbyates.com/privacy-statement/">Privacy Statement</a></li>
+                </ul>
+                <p class="text:1">Site by <a target="_blank" rel="noreferrer" href="https://growriva.com">growriva</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="search-panel bg:light">
+        <div data-reveal class="search-panel__no-results">
+            <p class="font:larken text:7">Sorry, we couldn't find any results.</p>
+            <div class="flex">
+                <p class="font:larken">View</p>
+                <ul class="flex">
+                    <li><a class="tag" href="https://webbyates.com/projects/">Projects</a></li>
+                    <li><a class="tag" href="https://webbyates.com/news/">News</a></li>
+                    <li><a class="tag" href="https://webbyates.com/team/">Team</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="search-panel__results">
+            <header data-reveal class="flex spacious wrap">
+                <h2 class="font:larken text:11">Results</h2>
+                <p class="font:larken text:11 search-panel__count">(49)</p>
+            </header>
+        </div>
+    </div>
+    <script type="speculationrules">
+        {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/webb-yates-2025\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch,
+        .no-prefetch a"}}]},"eagerness":"conservative"}]}
+    </script>
+    <style id='global-styles-inline-css'>
+        :root {
+            --wp--preset--aspect-ratio--square: 1;
+            --wp--preset--aspect-ratio--4-3: 4/3;
+            --wp--preset--aspect-ratio--3-4: 3/4;
+            --wp--preset--aspect-ratio--3-2: 3/2;
+            --wp--preset--aspect-ratio--2-3: 2/3;
+            --wp--preset--aspect-ratio--16-9: 16/9;
+            --wp--preset--aspect-ratio--9-16: 9/16;
+            --wp--preset--color--black: #000000;
+            --wp--preset--color--cyan-bluish-gray: #abb8c3;
+            --wp--preset--color--white: #ffffff;
+            --wp--preset--color--pale-pink: #f78da7;
+            --wp--preset--color--vivid-red: #cf2e2e;
+            --wp--preset--color--luminous-vivid-orange: #ff6900;
+            --wp--preset--color--luminous-vivid-amber: #fcb900;
+            --wp--preset--color--light-green-cyan: #7bdcb5;
+            --wp--preset--color--vivid-green-cyan: #00d084;
+            --wp--preset--color--pale-cyan-blue: #8ed1fc;
+            --wp--preset--color--vivid-cyan-blue: #0693e3;
+            --wp--preset--color--vivid-purple: #9b51e0;
+            --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg, rgba(6, 147, 227, 1) 0%, rgb(155, 81, 224) 100%);
+            --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg, rgb(122, 220, 180) 0%, rgb(0, 208, 130) 100%);
+            --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg, rgba(252, 185, 0, 1) 0%, rgba(255, 105, 0, 1) 100%);
+            --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg, rgba(255, 105, 0, 1) 0%, rgb(207, 46, 46) 100%);
+            --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg, rgb(238, 238, 238) 0%, rgb(169, 184, 195) 100%);
+            --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg, rgb(74, 234, 220) 0%, rgb(151, 120, 209) 20%, rgb(207, 42, 186) 40%, rgb(238, 44, 130) 60%, rgb(251, 105, 98) 80%, rgb(254, 248, 76) 100%);
+            --wp--preset--gradient--blush-light-purple: linear-gradient(135deg, rgb(255, 206, 236) 0%, rgb(152, 150, 240) 100%);
+            --wp--preset--gradient--blush-bordeaux: linear-gradient(135deg, rgb(254, 205, 165) 0%, rgb(254, 45, 45) 50%, rgb(107, 0, 62) 100%);
+            --wp--preset--gradient--luminous-dusk: linear-gradient(135deg, rgb(255, 203, 112) 0%, rgb(199, 81, 192) 50%, rgb(65, 88, 208) 100%);
+            --wp--preset--gradient--pale-ocean: linear-gradient(135deg, rgb(255, 245, 203) 0%, rgb(182, 227, 212) 50%, rgb(51, 167, 181) 100%);
+            --wp--preset--gradient--electric-grass: linear-gradient(135deg, rgb(202, 248, 128) 0%, rgb(113, 206, 126) 100%);
+            --wp--preset--gradient--midnight: linear-gradient(135deg, rgb(2, 3, 129) 0%, rgb(40, 116, 252) 100%);
+            --wp--preset--font-size--small: 13px;
+            --wp--preset--font-size--medium: 20px;
+            --wp--preset--font-size--large: 36px;
+            --wp--preset--font-size--x-large: 42px;
+            --wp--preset--spacing--20: 0.44rem;
+            --wp--preset--spacing--30: 0.67rem;
+            --wp--preset--spacing--40: 1rem;
+            --wp--preset--spacing--50: 1.5rem;
+            --wp--preset--spacing--60: 2.25rem;
+            --wp--preset--spacing--70: 3.38rem;
+            --wp--preset--spacing--80: 5.06rem;
+            --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+            --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+            --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+            --wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);
+            --wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);
+        }
+
+        :where(.is-layout-flex) {
+            gap: 0.5em;
+        }
+
+        :where(.is-layout-grid) {
+            gap: 0.5em;
+        }
+
+        body .is-layout-flex {
+            display: flex;
+        }
+
+        .is-layout-flex {
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .is-layout-flex> :is(*, div) {
+            margin: 0;
+        }
+
+        body .is-layout-grid {
+            display: grid;
+        }
+
+        .is-layout-grid> :is(*, div) {
+            margin: 0;
+        }
+
+        :where(.wp-block-columns.is-layout-flex) {
+            gap: 2em;
+        }
+
+        :where(.wp-block-columns.is-layout-grid) {
+            gap: 2em;
+        }
+
+        :where(.wp-block-post-template.is-layout-flex) {
+            gap: 1.25em;
+        }
+
+        :where(.wp-block-post-template.is-layout-grid) {
+            gap: 1.25em;
+        }
+
+        .has-black-color {
+            color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-color {
+            color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-color {
+            color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-color {
+            color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-color {
+            color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-color {
+            color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-color {
+            color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-color {
+            color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-color {
+            color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-color {
+            color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-color {
+            color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-color {
+            color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-background-color {
+            background-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-background-color {
+            background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-background-color {
+            background-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-background-color {
+            background-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-background-color {
+            background-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-background-color {
+            background-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-background-color {
+            background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-background-color {
+            background-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-border-color {
+            border-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-border-color {
+            border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-border-color {
+            border-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-border-color {
+            border-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-border-color {
+            border-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-border-color {
+            border-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-border-color {
+            border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-border-color {
+            border-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+            background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;
+        }
+
+        .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+            background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;
+        }
+
+        .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;
+        }
+
+        .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+            background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;
+        }
+
+        .has-cool-to-warm-spectrum-gradient-background {
+            background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;
+        }
+
+        .has-blush-light-purple-gradient-background {
+            background: var(--wp--preset--gradient--blush-light-purple) !important;
+        }
+
+        .has-blush-bordeaux-gradient-background {
+            background: var(--wp--preset--gradient--blush-bordeaux) !important;
+        }
+
+        .has-luminous-dusk-gradient-background {
+            background: var(--wp--preset--gradient--luminous-dusk) !important;
+        }
+
+        .has-pale-ocean-gradient-background {
+            background: var(--wp--preset--gradient--pale-ocean) !important;
+        }
+
+        .has-electric-grass-gradient-background {
+            background: var(--wp--preset--gradient--electric-grass) !important;
+        }
+
+        .has-midnight-gradient-background {
+            background: var(--wp--preset--gradient--midnight) !important;
+        }
+
+        .has-small-font-size {
+            font-size: var(--wp--preset--font-size--small) !important;
+        }
+
+        .has-medium-font-size {
+            font-size: var(--wp--preset--font-size--medium) !important;
+        }
+
+        .has-large-font-size {
+            font-size: var(--wp--preset--font-size--large) !important;
+        }
+
+        .has-x-large-font-size {
+            font-size: var(--wp--preset--font-size--x-large) !important;
+        }
+    </style>
+    <script src="https://webbyates.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+    <script src="https://webbyates.com/wp-content/themes/webb-yates-2025/dist/main.js?ver=1759219914" id="webb-yates-2025-js"></script>
+    <script src="https://unpkg.co/gsap@3/dist/gsap.min.js?ver=3.12.5" id="gsap-js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js?ver=3.12.5" id="scroll-trigger-js"></script>
+    <script id="ajax-filters-team-js-extra">
+        /* <![CDATA[ */
+        var ajaxfiltersteam = {
+            "ajaxurl": "https:\/\/webbyates.com\/wp-admin\/admin-ajax.php",
+            "query_vars": "[]"
+        };
+        /* ]]> */
+    </script>
+    <script src="https://webbyates.com/wp-content/themes/webb-yates-2025/js/wp-ajax/filters-team.js?ver=1.0" id="ajax-filters-team-js"></script>
+    <script id="ajax-filters-project-js-extra">
+        /* <![CDATA[ */
+        var ajaxfiltersproject = {
+            "ajaxurl": "https:\/\/webbyates.com\/wp-admin\/admin-ajax.php",
+            "query_vars": "[]"
+        };
+        /* ]]> */
+    </script>
+    <script src="https://webbyates.com/wp-content/themes/webb-yates-2025/js/wp-ajax/filters-project.js?ver=1.0" id="ajax-filters-project-js"></script>
+    <script id="ajax-filters-news-js-extra">
+        /* <![CDATA[ */
+        var ajaxfiltersnews = {
+            "ajaxurl": "https:\/\/webbyates.com\/wp-admin\/admin-ajax.php",
+            "query_vars": "[]"
+        };
+        /* ]]> */
+    </script>
+    <script src="https://webbyates.com/wp-content/themes/webb-yates-2025/js/wp-ajax/filters-news.js?ver=1.0" id="ajax-filters-news-js"></script>
+</body>
+
+</html>
